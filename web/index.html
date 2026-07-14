@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>DemoShot - Turn Screenshots into Product Demos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0a1a;color:#e2e8f0;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* Header */
+header{text-align:center;padding:80px 20px 40px}
+header h1{font-size:3.5rem;font-weight:800;background:linear-gradient(135deg,#667eea,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}
+header p{font-size:1.2rem;color:#94a3b8;max-width:600px;margin:0 auto}
+
+/* How it works */
+.steps{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:40px 0}
+.step{background:#1a1a2e;border:1px solid #2d2d44;border-radius:16px;padding:24px;flex:1;min-width:200px;max-width:280px;text-align:center}
+.step .num{width:36px;height:36px;border-radius:50%;background:#667eea;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-weight:700;font-size:1.1rem}
+.step h3{font-size:1rem;margin-bottom:6px}
+.step p{font-size:0.85rem;color:#94a3b8}
+
+/* Pricing */
+.pricing{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin:48px 0}
+.plan{background:#1a1a2e;border:1px solid #2d2d44;border-radius:20px;padding:32px;flex:1;min-width:260px;max-width:340px;position:relative}
+.plan.popular{border-color:#667eea;border-width:2px}
+.plan.popular::before{content:'MOST POPULAR';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#667eea;color:#fff;padding:4px 16px;border-radius:20px;font-size:0.75rem;font-weight:700;letter-spacing:1px}
+.plan h2{font-size:1.3rem;margin-bottom:4px}
+.plan .price{font-size:2.5rem;font-weight:800;color:#667eea;margin:12px 0}
+.plan .price span{font-size:1rem;color:#94a3b8;font-weight:400}
+.plan ul{list-style:none;margin:20px 0;font-size:0.9rem}
+.plan ul li{padding:6px 0;color:#cbd5e1}
+.plan ul li::before{content:'✓ ';color:#10b981}
+.btn{display:block;width:100%;padding:14px;border:none;border-radius:12px;font-size:1rem;font-weight:600;cursor:pointer;text-align:center;text-decoration:none;transition:0.2s}
+.btn-primary{background:linear-gradient(135deg,#667eea,#764ba2);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(102,126,234,0.3)}
+.btn-outline{background:transparent;border:1.5px solid #667eea;color:#667eea}
+.btn-outline:hover{background:rgba(102,126,234,0.1)}
+
+/* FAQ */
+.faq{margin:48px 0}
+.faq h2{text-align:center;font-size:1.8rem;margin-bottom:24px}
+.faq-item{background:#1a1a2e;border:1px solid #2d2d44;border-radius:12px;padding:16px 20px;margin:8px 0}
+.faq-item h3{font-size:0.95rem;margin-bottom:4px;color:#e2e8f0}
+.faq-item p{font-size:0.85rem;color:#94a3b8}
+
+/* Footer */
+footer{text-align:center;padding:40px 0;color:#64748b;font-size:0.85rem}
+footer a{color:#667eea;text-decoration:none}
+
+/* Demo section */
+.demo-video{text-align:center;margin:40px 0}
+.demo-video video{max-width:100%;border-radius:16px;border:1px solid #2d2d44;box-shadow:0 20px 60px rgba(0,0,0,0.3)}
+
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:32px 0}
+.feature{background:#1a1a2e;border:1px solid #2d2d44;border-radius:12px;padding:20px}
+.feature h3{font-size:1rem;margin-bottom:4px}
+.feature p{font-size:0.85rem;color:#94a3b8}
+
+@media(max-width:768px){
+  header h1{font-size:2.2rem}
+  .steps{flex-direction:column;align-items:center}
+  .pricing{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>DemoShot</h1>
+    <p>Upload screenshots. Get a product demo video in seconds. No editing skills needed.</p>
+  </header>
+
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Upload Screenshots</h3><p>Drop 2-10 screenshots of your product. PNG, JPG, or WebP.</p></div>
+    <div class="step"><div class="num">2</div><h3>AI Generates Transitions</h3><p>Smooth Ken Burns zoom + crossfade. Professional look, zero effort.</p></div>
+    <div class="step"><div class="num">3</div><h3>Add Narration (Optional)</h3><p>Upload a voiceover or use auto-TTS. Choose your language.</p></div>
+    <div class="step"><div class="num">4</div><h3>Export & Share</h3><p>Download MP4 ready for YouTube, Twitter, or your website.</p></div>
+  </div>
+
+  <div class="demo-video">
+    <video controls width="800" poster="static/poster.png">
+      <source src="static/demo.mp4" type="video/mp4">
+    </video>
+    <p style="margin-top:8px;color:#94a3b8;font-size:0.85rem">Demo: 3 screenshots → 11s video with crossfade transitions</p>
+  </div>
+
+  <div class="features">
+    <div class="feature"><h3>Ken Burns Effect</h3><p>Gentle zoom and pan on each screenshot for a cinematic feel.</p></div>
+    <div class="feature"><h3>Crossfade Transitions</h3><p>Smooth fade between screenshots. No hard cuts.</p></div>
+    <div class="feature"><h3>Voiceover Support</h3><p>Upload your narration or let AI generate it.</p></div>
+    <div class="feature"><h3>Background Music</h3><p>Add BGM to set the mood. Volume auto-adjusted.</p></div>
+    <div class="feature"><h3>1920x1080 Output</h3><p>Full HD resolution. Ready for YouTube, Twitter, LinkedIn.</p></div>
+    <div class="feature"><h3>100% Private</h3><p>Your files are processed locally. Nothing leaves your machine.</p></div>
+  </div>
+
+  <!-- Pricing -->
+  <h2 style="text-align:center;font-size:1.8rem;margin-top:48px">Simple Pricing</h2>
+  <div class="pricing">
+    <div class="plan">
+      <h2>Starter</h2>
+      <div class="price">$9<span>/month</span></div>
+      <ul>
+        <li>10 videos/month</li>
+        <li>Up to 5 screenshots per video</li>
+        <li>Ken Burns + crossfade</li>
+        <li>Standard quality</li>
+      </ul>
+      <a href="https://paypal.me/biuta666/9" class="btn btn-outline">Subscribe $9</a>
+    </div>
+    <div class="plan popular">
+      <h2>Pro</h2>
+      <div class="price">$19<span>/month</span></div>
+      <ul>
+        <li>50 videos/month</li>
+        <li>Up to 20 screenshots per video</li>
+        <li>Ken Burns + crossfade</li>
+        <li>Voiceover + BGM support</li>
+        <li>HD quality (1920x1080)</li>
+      </ul>
+      <a href="https://paypal.me/biuta666/19" class="btn btn-primary">Subscribe $19</a>
+    </div>
+    <div class="plan">
+      <h2>Lifetime</h2>
+      <div class="price">$99<span>once</span></div>
+      <ul>
+        <li>Unlimited videos</li>
+        <li>Unlimited screenshots</li>
+        <li>All Pro features</li>
+        <li>Priority support</li>
+        <li>Commercial license</li>
+      </ul>
+      <a href="https://paypal.me/biuta666/99" class="btn btn-outline">Buy $99</a>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>FAQ</h2>
+    <div class="faq-item"><h3>Do I need video editing skills?</h3><p>No. Upload screenshots, download a video. That's it.</p></div>
+    <div class="faq-item"><h3>What formats are supported?</h3><p>PNG, JPG, and WebP for screenshots. WAV and MP3 for audio.</p></div>
+    <div class="faq-item"><h3>Can I use the videos commercially?</h3><p>Yes. Pro and Lifetime plans include commercial license.</p></div>
+    <div class="faq-item"><h3>Where are my files processed?</h3><p>Everything runs locally. Your files never leave your machine.</p></div>
+    <div class="faq-item"><h3>Is there a free trial?</h3><p>Try the CLI version for free: <code>pip install demoshot</code> (coming soon)</p></div>
+  </div>
+</div>
+<footer>
+  <p>DemoShot by <a href="https://paypal.me/biuta666">biuta666</a> · Built with FFmpeg + Python · <a href="https://github.com/biuta666">GitHub</a></p>
+</footer>
+</body>
+</html>
